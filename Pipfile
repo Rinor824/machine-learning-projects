@@ -8,6 +8,8 @@ jupyter = "*"
 ipykernel = "*"
 pandas = "*"
 scikit-learn = "*"
+tensorflow = "*"
+matplotlib = "*"
 
 [dev-packages]
 
